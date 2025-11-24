@@ -1,0 +1,26 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="asgiref" />
+          <option value="dj-database-url" />
+          <option value="Django" />
+          <option value="django-admin-thumbnails" />
+          <option value="django-ckeditor" />
+          <option value="django-heroku" />
+          <option value="django-js-asset" />
+          <option value="djangorestframework" />
+          <option value="Pillow" />
+          <option value="psycopg2" />
+          <option value="pytz" />
+          <option value="six" />
+          <option value="sqlparse" />
+          <option value="tzdata" />
+          <option value="whitenoise" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
